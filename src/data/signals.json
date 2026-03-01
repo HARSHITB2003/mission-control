@@ -1,0 +1,82 @@
+[
+  {
+    "id": "s1",
+    "metric": "Open Support Tickets",
+    "value": 47,
+    "previousValue": 38,
+    "unit": "tickets",
+    "trend": "up",
+    "severity": "warning",
+    "timestamp": "2025-03-01T00:00:00Z"
+  },
+  {
+    "id": "s2",
+    "metric": "Sprint Velocity",
+    "value": 89,
+    "previousValue": 92,
+    "unit": "points",
+    "trend": "down",
+    "severity": "normal",
+    "timestamp": "2025-02-28T18:00:00Z"
+  },
+  {
+    "id": "s3",
+    "metric": "Budget Burn Rate",
+    "value": 112,
+    "previousValue": 98,
+    "unit": "%",
+    "trend": "up",
+    "severity": "warning",
+    "timestamp": "2025-02-28T23:59:00Z"
+  },
+  {
+    "id": "s4",
+    "metric": "Team Sentiment Score",
+    "value": 6.2,
+    "previousValue": 6.8,
+    "unit": "/10",
+    "trend": "down",
+    "severity": "warning",
+    "timestamp": "2025-02-24T12:00:00Z"
+  },
+  {
+    "id": "s5",
+    "metric": "Deployment Frequency",
+    "value": 4,
+    "previousValue": 8,
+    "unit": "per week",
+    "trend": "down",
+    "severity": "warning",
+    "timestamp": "2025-02-28T18:00:00Z"
+  },
+  {
+    "id": "s6",
+    "metric": "Compliance Audit Score",
+    "value": 82,
+    "previousValue": 88,
+    "unit": "%",
+    "trend": "down",
+    "severity": "warning",
+    "timestamp": "2025-02-25T17:00:00Z"
+  },
+  {
+    "id": "s7",
+    "metric": "Patient Portal Uptime",
+    "value": 99.1,
+    "previousValue": 99.9,
+    "unit": "%",
+    "trend": "down",
+    "severity": "warning",
+    "timestamp": "2025-03-01T00:00:00Z"
+  },
+  {
+    "id": "s8",
+    "metric": "Regulatory Submissions Pending",
+    "value": 2,
+    "previousValue": 3,
+    "unit": "submissions",
+    "trend": "down",
+    "severity": "normal",
+    "timestamp": "2025-02-28T18:00:00Z"
+  }
+]

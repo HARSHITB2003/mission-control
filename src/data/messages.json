@@ -1,0 +1,202 @@
+[
+  {
+    "id": "m1",
+    "channel": "#urgent",
+    "author": "Sarah Chen",
+    "content": "Patient Portal API is returning 502s for the last 15 mins. Checking load balancer and app instances. Will post in #project-updates when we have more.",
+    "timestamp": "2025-02-27T02:18:00Z",
+    "isUrgent": true
+  },
+  {
+    "id": "m2",
+    "channel": "#project-updates",
+    "author": "Sarah Chen",
+    "content": "Update: API issue was a bad deploy that rolled out to 2/5 nodes. Rollback in progress. Partner health may have seen errors – we're drafting comms.",
+    "timestamp": "2025-02-27T02:45:00Z",
+    "isUrgent": true
+  },
+  {
+    "id": "m3",
+    "channel": "#urgent",
+    "author": "David Okonkwo",
+    "content": "Compliance blocker: GxP audit remediation docs for Patient Portal change control are due March 5. We can't sign off the last release until these are in. @sarah.chen can you prioritize?",
+    "timestamp": "2025-02-27T09:00:00Z",
+    "isUrgent": true
+  },
+  {
+    "id": "m4",
+    "channel": "#project-updates",
+    "author": "Maria Santos",
+    "content": "Phase III Data Migration – signed off and closed. 🎉 Huge thanks to everyone. Retro is Thursday 3pm.",
+    "timestamp": "2025-02-28T17:05:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m5",
+    "channel": "#general",
+    "author": "James Wong",
+    "content": "Reminder: Regulatory Submission Automation sprint review Friday 2pm. Demo of eCTD validation workflow. All welcome.",
+    "timestamp": "2025-02-26T09:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m6",
+    "channel": "#general",
+    "author": "Alex Rivera",
+    "content": "AI Chatbot demo for Legal/Compliance is Tuesday March 4 at 3pm. Please don't deploy to the pilot env that day so we have a clean demo.",
+    "timestamp": "2025-02-24T11:30:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m7",
+    "channel": "#project-updates",
+    "author": "Sarah Chen",
+    "content": "Patient Portal: steering approved the revised budget. Go-live date is fixed – no further slip. We're reprioritizing API stability and capacity work this sprint.",
+    "timestamp": "2025-02-28T14:30:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m8",
+    "channel": "#urgent",
+    "author": "DevOps Bot",
+    "content": "Deployment failed: patient-portal-api v2.4.1 – health check timeout on staging. Rollback triggered.",
+    "timestamp": "2025-02-26T22:00:00Z",
+    "isUrgent": true
+  },
+  {
+    "id": "m9",
+    "channel": "#project-updates",
+    "author": "Priya Sharma",
+    "content": "Pharmacovigilance Dashboard: security review is scheduled March 6. Pre-questionnaire and architecture diagrams due March 4. I'll drop the link in the project channel.",
+    "timestamp": "2025-02-23T15:45:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m10",
+    "channel": "#random",
+    "author": "Jordan Lee",
+    "content": "Who's in for lunch at the usual place tomorrow? 12:30.",
+    "timestamp": "2025-02-25T16:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m11",
+    "channel": "#general",
+    "author": "HR Team",
+    "content": "Quick reminder: pulse survey closes EOD Friday. Your feedback on workload and balance really helps us support the team. Takes ~2 mins.",
+    "timestamp": "2025-02-21T10:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m12",
+    "channel": "#project-updates",
+    "author": "James Wong",
+    "content": "Regulatory Submission: validation team signed off the eCTD workflow. One minor finding we're fixing this sprint. On track for March 15.",
+    "timestamp": "2025-02-27T16:45:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m13",
+    "channel": "#urgent",
+    "author": "Sarah Chen",
+    "content": "We have a bridge with Partner Health at 4pm re the API incident. I'll need @alex and @mike for technical details. Post-mortem draft by EOD tomorrow.",
+    "timestamp": "2025-02-27T12:00:00Z",
+    "isUrgent": true
+  },
+  {
+    "id": "m14",
+    "channel": "#random",
+    "author": "Mike Torres",
+    "content": "New coffee machine in the 4th floor kitchen is legit. That is all.",
+    "timestamp": "2025-02-20T08:15:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m15",
+    "channel": "#general",
+    "author": "Sarah Chen",
+    "content": "All-hands Monday 11am – we'll cover Q1 priorities, Phase III success, and Patient Portal timeline. Optional Q&A after.",
+    "timestamp": "2025-02-22T10:35:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m16",
+    "channel": "#project-updates",
+    "author": "David Okonkwo",
+    "content": "GxP Audit System: remediation review for Patient Portal change control is scheduled March 5. Template for revised docs is in the compliance share. Please upload by EOD March 4.",
+    "timestamp": "2025-02-27T09:15:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m17",
+    "channel": "#urgent",
+    "author": "DevOps Bot",
+    "content": "Staging deployment rollback completed. patient-portal-api is back on v2.3.9. Investigating root cause.",
+    "timestamp": "2025-02-26T22:12:00Z",
+    "isUrgent": true
+  },
+  {
+    "id": "m18",
+    "channel": "#random",
+    "author": "Jordan Lee",
+    "content": "Recommendation: watch the new doc on clinical trial diversity. Really relevant for how we think about our Phase III data and reporting.",
+    "timestamp": "2025-02-23T19:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m19",
+    "channel": "#project-updates",
+    "author": "Maria Santos",
+    "content": "Phase III migration: partial equipment shipment from MedEquip arriving March 3. We're good – migration is already done with existing kit. Just FYI for future trials.",
+    "timestamp": "2025-02-25T12:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m20",
+    "channel": "#general",
+    "author": "Finance",
+    "content": "Q1 budget review is next week. Please ensure your project forecasts are updated in the planning tool by EOD Wednesday. Thanks!",
+    "timestamp": "2025-02-24T14:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m21",
+    "channel": "#project-updates",
+    "author": "Alex Rivera",
+    "content": "AI Chatbot: Legal and Compliance review completed. We're clear for the stakeholder demo on March 4. Guardrails and logging approved.",
+    "timestamp": "2025-02-28T11:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m22",
+    "channel": "#urgent",
+    "author": "Sarah Chen",
+    "content": "Post-mortem for the API incident is in the wiki. Root cause: config drift on 2 nodes after a partial deploy. We're adding checks to prevent partial rollout. Link in thread.",
+    "timestamp": "2025-02-28T10:00:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m23",
+    "channel": "#random",
+    "author": "Priya Sharma",
+    "content": "I'm in for lunch @jordan",
+    "timestamp": "2025-02-25T16:05:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m24",
+    "channel": "#general",
+    "author": "David Okonkwo",
+    "content": "Compliance reminder: if you're touching anything GxP (Patient Portal, PV, Regulatory, Audit), please ensure change control is updated. We had findings in the last audit and need to close them by March 5.",
+    "timestamp": "2025-02-26T08:30:00Z",
+    "isUrgent": false
+  },
+  {
+    "id": "m25",
+    "channel": "#project-updates",
+    "author": "James Wong",
+    "content": "EMA submission pipeline: validation scripts are in. One minor fix in progress. We're on track for the March 15 deadline. Great work team.",
+    "timestamp": "2025-02-28T15:00:00Z",
+    "isUrgent": false
+  }
+]

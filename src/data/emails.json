@@ -1,0 +1,182 @@
+[
+  {
+    "id": "e1",
+    "from": "procurement@medequip-supply.com",
+    "to": "digital-team@pharma.com",
+    "subject": "URGENT: 2-week delay on Phase III trial monitoring equipment",
+    "body": "We regret to inform you that our supplier for the validated temperature loggers has notified us of a component shortage. Shipment for Order #88472 will be delayed by approximately 14 days. This may impact your Clinical Trial Phase III Data Migration timeline. We are sourcing alternative suppliers and will update you by EOD Wednesday.",
+    "timestamp": "2025-02-24T09:15:00Z",
+    "hasAttachment": true,
+    "isRead": false
+  },
+  {
+    "id": "e2",
+    "from": "compliance@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "GxP Compliance Audit – Preliminary findings require action",
+    "body": "The internal audit team has completed the draft report for the GxP Compliance Audit System. We have identified 3 minor non-conformances in the change control documentation for the Patient Portal. Please schedule a remediation review by March 5. Attachment: Audit_Findings_Draft.pdf",
+    "timestamp": "2025-02-25T14:30:00Z",
+    "hasAttachment": true,
+    "isRead": true
+  },
+  {
+    "id": "e3",
+    "from": "finance@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Patient Portal Redesign – Q1 budget overrun alert",
+    "body": "The Patient Portal Redesign project has exceeded its allocated Q1 budget by 18% ($127K over). Primary drivers: extended vendor SOW for UX research and unplanned infra scaling. We need a revised forecast and mitigation plan by Friday. Please include in the next steering committee pack.",
+    "timestamp": "2025-02-26T11:00:00Z",
+    "hasAttachment": true,
+    "isRead": false
+  },
+  {
+    "id": "e4",
+    "from": "sarah.chen@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Invite: Patient Portal Steering – Weekly Sync",
+    "body": "Hi all, recurring invite for the Patient Portal Redesign weekly steering. Same time every Thursday 10am. Agenda: budget, timeline, and API stability. Conference link in calendar.",
+    "timestamp": "2025-02-18T08:00:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e5",
+    "from": "james.wong@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Invite: Regulatory Submission Automation – Sprint Review",
+    "body": "Sprint 12 review for Regulatory Submission Automation. Demo of the new eCTD validation workflow. Friday Feb 28, 2pm. All product and compliance stakeholders welcome.",
+    "timestamp": "2025-02-20T16:45:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e6",
+    "from": "support-escalation@partner-health.org",
+    "to": "digital-team@pharma.com",
+    "subject": "ESCALATION: Patient Portal API downtime – multiple sites affected",
+    "body": "Our integration team is reporting repeated 502/503 errors on the Patient Portal API since approximately 02:00 UTC today. Three regional sites cannot load patient medication history. We have a joint governance call at 4pm – please confirm attendance and provide a status update. This is impacting live patient workflows.",
+    "timestamp": "2025-02-27T07:22:00Z",
+    "hasAttachment": false,
+    "isRead": false
+  },
+  {
+    "id": "e7",
+    "from": "migration-lead@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Phase III Data Migration – COMPLETE ✓",
+    "body": "Great news: the Clinical Trial Phase III Data Migration has been signed off. All validated environments have been cut over, and the final reconciliation report shows 100% data integrity. Thanks to everyone who pulled late nights. We'll do a retrospective next week and update the project to Completed.",
+    "timestamp": "2025-02-28T17:00:00Z",
+    "hasAttachment": true,
+    "isRead": true
+  },
+  {
+    "id": "e8",
+    "from": "hr@pharma.com",
+    "to": "digital-lead@pharma.com",
+    "subject": "Follow-up: Digital team sentiment and workload",
+    "body": "Following the recent pulse survey, the Digital team scored below company average on sustainable pace and work-life balance. HR would like to schedule a short call to discuss capacity, deadlines, and any support we can provide. No blame – we want to help. Can you suggest 2–3 slots next week?",
+    "timestamp": "2025-02-24T13:00:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e9",
+    "from": "regulatory-ops@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Reminder: EMA submission deadline – March 15",
+    "body": "Friendly reminder: the Regulatory Submission Automation pipeline must support the EMA submission package by March 15. All validation scripts and eCTD assembly need to be signed off by March 10. Please confirm the automation is on track in the next status report.",
+    "timestamp": "2025-02-26T09:00:00Z",
+    "hasAttachment": false,
+    "isRead": false
+  },
+  {
+    "id": "e10",
+    "from": "sarah.chen@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Invite: All-hands – Digital Q1 priorities",
+    "body": "Monthly all-hands. We'll cover Q1 priorities, Phase III migration success, and Patient Portal timeline. Monday March 3, 11am. Optional Q&A after.",
+    "timestamp": "2025-02-22T10:30:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e11",
+    "from": "security@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Pharmacovigilance Dashboard – Security review scheduled",
+    "body": "The security review for the Pharmacovigilance Dashboard is scheduled for March 6. Please ensure the pre-questionnaire and architecture diagrams are uploaded to the shared folder by March 4. Let us know if you need an extension.",
+    "timestamp": "2025-02-23T15:20:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e12",
+    "from": "procurement@medequip-supply.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Re: URGENT: 2-week delay on Phase III trial monitoring equipment",
+    "body": "Update: we have secured a partial shipment that will cover 60% of your order, arriving March 3. The remainder will follow by March 10. Please confirm if partial delivery works for your migration team.",
+    "timestamp": "2025-02-25T11:00:00Z",
+    "hasAttachment": false,
+    "isRead": false
+  },
+  {
+    "id": "e13",
+    "from": "compliance@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Action required: Audit remediation – change control docs",
+    "body": "Following up on the GxP audit. Please upload the revised change control documentation for the last 3 Patient Portal releases to the compliance portal by March 5. Template attached.",
+    "timestamp": "2025-02-27T08:45:00Z",
+    "hasAttachment": true,
+    "isRead": false
+  },
+  {
+    "id": "e14",
+    "from": "james.wong@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Invite: AI Chatbot Pilot – Demo for stakeholders",
+    "body": "Internal AI Chatbot Pilot demo for Legal and Compliance. We'll show the guardrails and logging. Tuesday March 4, 3pm. Please keep the test environment stable that day.",
+    "timestamp": "2025-02-21T14:00:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e15",
+    "from": "support-escalation@partner-health.org",
+    "to": "digital-team@pharma.com",
+    "subject": "Re: Patient Portal API – Post-incident summary requested",
+    "body": "Thank you for the bridge yesterday. Could you share the post-incident summary and root cause once available? We need it for our own incident report and for the joint governance meeting next week.",
+    "timestamp": "2025-02-28T09:00:00Z",
+    "hasAttachment": false,
+    "isRead": false
+  },
+  {
+    "id": "e16",
+    "from": "finance@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Patient Portal – Revised forecast received, next steps",
+    "body": "We've received the revised forecast. Steering committee has approved the additional runway with the condition that the go-live date does not slip further. Please confirm commitment to the revised timeline in the next status update.",
+    "timestamp": "2025-02-28T14:00:00Z",
+    "hasAttachment": false,
+    "isRead": true
+  },
+  {
+    "id": "e17",
+    "from": "regulatory-ops@pharma.com",
+    "to": "digital-team@pharma.com",
+    "subject": "Regulatory Submission Automation – Validation sign-off",
+    "body": "The validation team has completed testing of the eCTD assembly workflow. Sign-off document is attached. One minor finding to address before March 10. Well done to the team.",
+    "timestamp": "2025-02-27T16:30:00Z",
+    "hasAttachment": true,
+    "isRead": true
+  },
+  {
+    "id": "e18",
+    "from": "hr@pharma.com",
+    "to": "digital-lead@pharma.com",
+    "subject": "Reminder: Sentiment follow-up call – March 2",
+    "body": "Quick reminder: we have the follow-up call on team sentiment and workload tomorrow (March 2) at 2pm. No prep needed – just a conversation. See you then.",
+    "timestamp": "2025-03-01T08:00:00Z",
+    "hasAttachment": false,
+    "isRead": false
+  }
+]

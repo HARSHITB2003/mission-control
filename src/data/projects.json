@@ -1,0 +1,117 @@
+[
+  {
+    "id": "p1",
+    "name": "Clinical Trial Phase III Data Migration",
+    "description": "Migration of Phase III clinical trial data to validated systems with full audit trail and reconciliation. Supports regulatory submission readiness.",
+    "status": "completed",
+    "owner": "Maria Santos",
+    "deadline": "2025-02-28",
+    "percentComplete": 100,
+    "lastUpdate": "2025-02-28T17:00:00Z",
+    "milestones": [
+      { "name": "Environment validation sign-off", "date": "2025-02-15", "done": true },
+      { "name": "Dry run migration", "date": "2025-02-20", "done": true },
+      { "name": "Production cutover", "date": "2025-02-25", "done": true },
+      { "name": "Reconciliation and closure", "date": "2025-02-28", "done": true }
+    ],
+    "risks": [
+      { "description": "Supplier delay on monitoring equipment", "severity": "medium", "mitigation": "Partial shipment secured; migration completed with existing kit." }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Patient Portal Redesign",
+    "description": "End-to-end redesign of the patient-facing portal: new UX, API modernization, and improved accessibility. Critical for partner integrations and patient engagement.",
+    "status": "delayed",
+    "owner": "Sarah Chen",
+    "deadline": "2025-04-15",
+    "percentComplete": 62,
+    "lastUpdate": "2025-02-28T14:00:00Z",
+    "milestones": [
+      { "name": "Discovery and UX research", "date": "2025-01-31", "done": true },
+      { "name": "API v2 rollout", "date": "2025-02-28", "done": false },
+      { "name": "UAT with pilot sites", "date": "2025-03-31", "done": false },
+      { "name": "Production go-live", "date": "2025-04-15", "done": false }
+    ],
+    "risks": [
+      { "description": "Budget overrun (18% Q1); extended vendor SOW and infra scaling", "severity": "high", "mitigation": "Revised forecast approved by steering; go-live date non-negotiable." },
+      { "description": "API stability issues causing partner escalations and downtime", "severity": "critical", "mitigation": "Incident response and post-mortem; capacity and reliability work prioritized." }
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "Regulatory Submission Automation",
+    "description": "Automate eCTD assembly, validation, and submission workflows for EMA and FDA. Reduces manual errors and cycle time for regulatory filings.",
+    "status": "on-track",
+    "owner": "James Wong",
+    "deadline": "2025-03-15",
+    "percentComplete": 88,
+    "lastUpdate": "2025-02-27T16:30:00Z",
+    "milestones": [
+      { "name": "eCTD validation scripts", "date": "2025-02-20", "done": true },
+      { "name": "Validation team sign-off", "date": "2025-02-27", "done": true },
+      { "name": "EMA pipeline ready", "date": "2025-03-10", "done": false },
+      { "name": "Submission support live", "date": "2025-03-15", "done": false }
+    ],
+    "risks": [
+      { "description": "One minor validation finding to close before March 10", "severity": "low", "mitigation": "Assigned to dev; fix scheduled this sprint." }
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "Internal AI Chatbot Pilot",
+    "description": "Pilot of an internal AI assistant for policy lookup, SOP summaries, and Q&A. Includes guardrails, logging, and compliance review.",
+    "status": "on-track",
+    "owner": "Alex Rivera",
+    "deadline": "2025-03-31",
+    "percentComplete": 70,
+    "lastUpdate": "2025-02-26T10:00:00Z",
+    "milestones": [
+      { "name": "Legal and Compliance review", "date": "2025-02-28", "done": true },
+      { "name": "Stakeholder demo", "date": "2025-03-04", "done": false },
+      { "name": "Pilot group rollout", "date": "2025-03-20", "done": false },
+      { "name": "Pilot evaluation report", "date": "2025-03-31", "done": false }
+    ],
+    "risks": [
+      { "description": "Compliance approval for external LLM usage", "severity": "medium", "mitigation": "Using approved vendor and data boundaries; demo scheduled for Legal." }
+    ]
+  },
+  {
+    "id": "p5",
+    "name": "Pharmacovigilance Dashboard",
+    "description": "Unified dashboard for adverse event reporting, signal detection, and regulatory reporting metrics. Replaces legacy spreadsheets and manual aggregation.",
+    "status": "at-risk",
+    "owner": "Priya Sharma",
+    "deadline": "2025-04-30",
+    "percentComplete": 55,
+    "lastUpdate": "2025-02-25T12:00:00Z",
+    "milestones": [
+      { "name": "Data model and API", "date": "2025-02-15", "done": true },
+      { "name": "Security review", "date": "2025-03-06", "done": false },
+      { "name": "PV team UAT", "date": "2025-04-15", "done": false },
+      { "name": "Production release", "date": "2025-04-30", "done": false }
+    ],
+    "risks": [
+      { "description": "Security review may surface findings that delay release", "severity": "medium", "mitigation": "Pre-questionnaire and architecture docs in progress; early alignment with security." }
+    ]
+  },
+  {
+    "id": "p6",
+    "name": "GxP Compliance Audit System",
+    "description": "System to manage GxP audits, findings, CAPAs, and evidence. Ensures traceability and readiness for regulatory inspections.",
+    "status": "on-track",
+    "owner": "David Okonkwo",
+    "deadline": "2025-03-31",
+    "percentComplete": 75,
+    "lastUpdate": "2025-02-27T08:45:00Z",
+    "milestones": [
+      { "name": "Audit finding workflow", "date": "2025-02-20", "done": true },
+      { "name": "Remediation doc upload", "date": "2025-03-05", "done": false },
+      { "name": "CAPA integration", "date": "2025-03-20", "done": false },
+      { "name": "Internal audit pilot complete", "date": "2025-03-31", "done": false }
+    ],
+    "risks": [
+      { "description": "3 minor non-conformances in Patient Portal change control docs", "severity": "medium", "mitigation": "Remediation review scheduled; template provided for revised documentation." }
+    ]
+  }
+]
